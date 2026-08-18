@@ -58,9 +58,6 @@ class ExpertSystem:
                     changed = True
 
 
-# ============================================================
-# FITNESS CALCULATIONS
-# ============================================================
 
 def calculate_bmi(weight, height):
     height_m = height / 100
@@ -120,9 +117,6 @@ def calculate_macros(calorie_target, protein):
     return protein, carbohydrates, fat
 
 
-# ============================================================
-# WORKOUT GENERATOR
-# ============================================================
 
 def get_workout_plan(goal, experience, environment, training_days):
     gym_plans = {
@@ -341,9 +335,6 @@ def display_workout_plan(goal, experience, environment, training_days):
     print("\nNote: Exercise selection and training volume should be adjusted to individual ability.")
 
 
-# ============================================================
-# FOOD RECOMMENDATION ENGINE
-# ============================================================
 
 def get_food_recommendations(goal):
     food_database = {
@@ -444,9 +435,6 @@ def display_food_recommendations(goal, calorie_target, protein):
 
 
 
-# ============================================================
-# FITNESS PROFILE SCORE
-# ============================================================
 
 def calculate_fitness_score(
     bmi,
@@ -465,9 +453,6 @@ def calculate_fitness_score(
 
     score = 0
 
-    # --------------------------------------------------------
-    # 1. BMI CONTRIBUTION - 25 POINTS
-    # --------------------------------------------------------
 
     if 18.5 <= bmi <= 24.9:
         score += 25
@@ -478,9 +463,6 @@ def calculate_fitness_score(
     else:
         score += 8
 
-    # --------------------------------------------------------
-    # 2. ACTIVITY CONTRIBUTION - 20 POINTS
-    # --------------------------------------------------------
 
     activity_points = {
         "sedentary": 5,
@@ -492,9 +474,6 @@ def calculate_fitness_score(
 
     score += activity_points.get(activity_level, 10)
 
-    # --------------------------------------------------------
-    # 3. TRAINING CONSISTENCY - 20 POINTS
-    # --------------------------------------------------------
 
     if training_days >= 6:
         score += 20
@@ -511,9 +490,6 @@ def calculate_fitness_score(
     else:
         score += 0
 
-    # --------------------------------------------------------
-    # 4. PROTEIN ADEQUACY - 20 POINTS
-    # --------------------------------------------------------
 
     protein_per_kg = protein / weight
 
@@ -528,9 +504,6 @@ def calculate_fitness_score(
     else:
         score += 5
 
-    # --------------------------------------------------------
-    # 5. GOAL ALIGNMENT - 15 POINTS
-    # --------------------------------------------------------
 
     goal = goal.lower().strip()
 
@@ -561,9 +534,6 @@ def calculate_fitness_score(
     else:
         score += 8
 
-    # --------------------------------------------------------
-    # FINAL SCORE
-    # --------------------------------------------------------
 
     return min(score, 100)
 
@@ -628,9 +598,6 @@ def display_fitness_score(
     )
 
 
-# ============================================================
-# INPUT FUNCTIONS
-# ============================================================
 
 def get_positive_number(prompt):
     while True:
@@ -749,9 +716,6 @@ def get_training_days():
             print("Please enter a valid number.")
 
 
-# ============================================================
-# DISPLAY FUNCTIONS
-# ============================================================
 
 def display_fitness_analysis(age, gender, height, weight, bmi, bmi_category, bmr, tdee, activity_level, goal):
     print("\n" + "=" * 60)
@@ -831,9 +795,6 @@ def display_reasoning(system):
             print(f"{i}. {step}")
 
 
-# ============================================================
-# MAIN PROGRAM
-# ============================================================
 
 def main():
     print("=" * 60)
