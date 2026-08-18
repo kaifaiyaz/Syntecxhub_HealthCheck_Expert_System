@@ -1,74 +1,75 @@
-# 🏋️ FitAI — AI Fitness & Nutrition Assistant
+# 🩺 HealthCheck — Rule-Based Health Expert System
 
 ## 📌 Syntecxhub AI Internship — Project 2
 
 **Project:** Rule-Based Expert System  
-**Application:** FitAI — AI Fitness & Nutrition Assistant  
+**Application:** HealthCheck — Rule-Based Health Expert System  
 **Domain:** Artificial Intelligence / Expert Systems  
 **Language:** Python  
 **AI Technique:** Rule-Based Reasoning + Forward Chaining  
-**GUI:** Tkinter  
+**GUI:** Tkinter
 
 ---
 
 ## 📖 Project Overview
 
-FitAI is a Rule-Based Artificial Intelligence fitness and nutrition assistant developed as part of the **Syntecxhub Artificial Intelligence Internship — Project 2**.
+HealthCheck is a Rule-Based Artificial Intelligence expert system developed as part of the Syntecxhub Artificial Intelligence Internship — Project 2.
 
-The system accepts user-provided fitness information as facts and applies predefined **IF-THEN rules** to derive conclusions and personalized recommendations.
+The system accepts user-provided symptoms as facts and applies predefined IF-THEN rules to infer conclusions.
 
-The project demonstrates the core concepts of a Rule-Based Expert System, including:
+The project demonstrates the fundamental concepts of a Rule-Based Expert System, including:
 
 - Fact Base
 - Rule Base
 - IF-THEN Rules
 - Forward Chaining
 - Multi-Step Inference
-- Inference / Reasoning Log
+- Inference Log
 - Explainable AI
-- Fitness Calculations
-- Nutrition Recommendations
-- Workout Planning
+- Graphical User Interface
 
-The fitness domain is used as a practical application of the required rule-based AI concepts.
+The system is designed for educational demonstration of Artificial Intelligence reasoning.
 
 ---
 
-# 🎯 Project 2 Requirements
+## 🎯 Project Objectives
 
-The project implements the major components required for a Rule-Based Expert System.
+The main objectives of this project are:
 
-| Requirement | Implementation |
-|---|---|
-| Rule Engine | `Rule` and `ExpertSystem` classes |
-| Fact Base | User fitness information stored as facts |
-| Rule Base | Predefined IF-THEN fitness rules |
-| User Input | Interactive Tkinter interface |
-| Forward Chaining | Repeated rule evaluation |
-| Multi-Step Inference | Derived facts can trigger additional rules |
-| Inference Log | Fired rules and reasoning are recorded |
-| Conclusions | Personalized fitness and nutrition recommendations |
-| Explainability | Reasoning path is displayed to the user |
+- Build a small Rule-Based Expert System.
+- Maintain a fact base.
+- Maintain a knowledge base of IF-THEN rules.
+- Accept user-provided symptoms as facts.
+- Implement forward chaining.
+- Support multi-step inference.
+- Generate conclusions from available facts.
+- Record inference steps.
+- Display the reasoning process.
+- Provide an interactive graphical interface.
 
 ---
 
-# 🧠 Artificial Intelligence Approach
+## 🧠 Artificial Intelligence Approach
 
-FitAI uses a **Rule-Based Expert System**.
+The system uses a Rule-Based Expert System.
 
-The system starts with facts obtained from the user's profile and checks them against a predefined rule base.
+User-provided symptoms are stored as facts. The inference engine compares these facts with predefined rule conditions.
+
+When all conditions of a rule are satisfied, the rule fires and generates a new conclusion.
 
 ```text
-USER INPUT
-    ↓
-FACT BASE
-    ↓
-RULE BASE
-    ↓
-FORWARD CHAINING
-    ↓
-NEW FACTS / CONCLUSIONS
-    ↓
-PERSONALIZED RECOMMENDATIONS
-    ↓
-INFERENCE / REASONING LOG
+User Symptoms
+      ↓
+Fact Base
+      ↓
+Rule Base
+      ↓
+Forward Chaining
+      ↓
+New Facts
+      ↓
+Further Rule Evaluation
+      ↓
+Final Conclusions
+      ↓
+Inference Log
